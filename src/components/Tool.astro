@@ -1,5 +1,9 @@
 ---
+import { STYLES, FILTERS } from '../scripts/styles.js';
 const { cat = 'todos' } = Astro.props;
+const sample = 'Letras Bonitas';
+const list = cat === 'todos' ? STYLES : [...STYLES.filter((x) => x[1] === cat), ...STYLES.filter((x) => x[1] !== cat)];
+const initial = list.map(([n, , f]) => [n, f(sample)]);
 ---
 <section class="tool" aria-label="Conversor de letras" data-cat={cat}>
   <div class="inrow">
@@ -31,20 +35,23 @@ const { cat = 'todos' } = Astro.props;
     <label class="chk"><input type="checkbox" id="noacc"> Quitar acentos y ñ</label>
     <span class="count" id="count"></span>
   </div>
-  <nav class="filters" id="filters" aria-label="Filtrar estilos"></nav>
-  <div class="results" id="results" aria-live="polite"></div>
+  <nav class="filters" id="filters" aria-label="Filtrar estilos">
+    {FILTERS.map(([k, l]) => <button class="opt" type="button" data-f={k} aria-pressed={String(k === cat)}>{l}</button>)}
+  </nav>
+  <div class="results" id="results" aria-live="polite">
+    {initial.map(([n, o], i) => <div class="card"><div class="meta"><div class="name">{n}</div><div class="out">{o}</div></div><button class="copy" type="button" data-i={i} data-label="Copiar">Copiar</button></div>)}
+  </div>
   <p class="tnote">La ñ y las letras con acento casi no tienen versión decorada. Activa «Quitar acentos y ñ» para que todas las letras cambien.</p>
 </section>
 
 <script>
-import { STYLES, FILTERS, copyText, esc } from '../scripts/styles.js';
+import { STYLES, copyText, esc } from '../scripts/styles.js';
 const $ = (id) => document.getElementById(id);
 const root = document.querySelector('.tool');
 const txt = $('txt'), results = $('results'), deco = $('deco'), noacc = $('noacc'), filters = $('filters'), count = $('count');
 let mode = 'normal';
 let cat = root.dataset.cat || 'todos';
 try { const t = localStorage.getItem('lb-text'); if (t !== null) txt.value = t; } catch (e) {}
-filters.innerHTML = FILTERS.map(([k, l]) => `<button class="opt" type="button" data-f="${k}" aria-pressed="${k === cat}">${l}</button>`).join('');
 const prep = () => {
   let s = txt.value;
   if (mode === 'upper') s = s.toLocaleUpperCase('es-MX');

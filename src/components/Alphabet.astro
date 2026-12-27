@@ -1,7 +1,12 @@
 ---
+import { STYLES } from '../scripts/styles.js';
+const up = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const rows = STYLES.filter((s) => s[3]).map(([n, , f]) => [n, [...up, ...up.toLowerCase()].map((c) => f(c))]);
 ---
 <section class="alpha" aria-label="Abecedario en letras bonitas">
-  <div class="alpha-list" id="alphaList"></div>
+  <div class="alpha-list" id="alphaList">
+    {rows.map(([n, L], i) => <div class="arow"><div class="ahead"><span class="name">{n}</span><button class="copy" type="button" data-all={i} data-label="Copiar todo">Copiar todo</button></div><div class="aletters">{L.map((c) => <button class="aletter" type="button" data-copy={c}>{c}</button>)}</div></div>)}
+  </div>
   <p class="tnote">Toca una letra para copiarla sola o usa Copiar todo para el abecedario completo.</p>
 </section>
 <script>
@@ -9,7 +14,6 @@ import { STYLES, copyText, esc } from '../scripts/styles.js';
 const list = document.getElementById('alphaList');
 const up = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', lo = up.toLowerCase();
 const rows = STYLES.filter((s) => s[3]).map(([n, , f]) => [n, [...up].map((c) => f(c)), [...lo].map((c) => f(c))]);
-list.innerHTML = rows.map(([n, U, L], i) => `<div class="arow"><div class="ahead"><span class="name">${esc(n)}</span><button class="copy" type="button" data-all="${i}" data-label="Copiar todo">Copiar todo</button></div><div class="aletters">${[...U, ...L].map((c) => `<button class="aletter" type="button" data-copy="${esc(c)}">${esc(c)}</button>`).join('')}</div></div>`).join('');
 list.addEventListener('click', (e) => {
   const a = e.target.closest('[data-all]');
   if (a) { const r = rows[a.dataset.all]; copyText(r[1].join('') + ' ' + r[2].join(''), a); return; }
