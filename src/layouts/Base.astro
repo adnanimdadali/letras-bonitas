@@ -4,6 +4,8 @@ import '@fontsource/nunito/latin-700.css';
 import '@fontsource/nunito/latin-800.css';
 import '@fontsource/baloo-2/latin-800.css';
 import '../styles/global.css';
+import nunito400 from '@fontsource/nunito/files/nunito-latin-400-normal.woff2?url';
+import baloo800 from '@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2?url';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 const { title, description, schema = [] } = Astro.props;
@@ -20,6 +22,8 @@ const site = 'Mis Letras Bonitas';
   <link rel="canonical" href={canonical}>
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#163a5a">
+  <link rel="preload" href={nunito400} as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href={baloo800} as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
