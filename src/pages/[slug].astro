@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import PageView from '../components/PageView.astro';
+import Base from '../layouts/Base.astro';
+import { render } from 'astro:content';
+export async function getStaticPaths() {
+  const paginas = (await getCollection('paginas')).filter((p) => p.id !== 'inicio');
+  const legal = await getCollection('legal');
+  return [
+    ...paginas.map((entry) => ({ params: { slug: entry.id }, props: { entry, kind: 'pagina' } })),
+    ...legal.map((entry) => ({ params: { slug: entry.id }, props: { entry, kind: 'legal' } })),
+  ];
+}
+const { entry, kind } = Astro.props;
+let Content;
+if (kind === 'legal') ({ Content } = await render(entry));
+const fecha = kind === 'legal' ? new Date(entry.data.updated + 'T12:00:00').toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+---
+{kind === 'pagina' ? <PageView entry={entry} /> : (
+  <Base title={entry.data.title} description={entry.data.description}>
+    <section class="hero legal-hero">
+      <div class="hwrap2">
+        <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span>›</span>{entry.data.h1}</nav>
+        <h1>{entry.data.h1}</h1>
+      </div>
+    </section>
+    <article class="article">
+      <p class="updated">Última actualización: {fecha}</p>
+      <Content />
+    </article>
+  </Base>
+)}

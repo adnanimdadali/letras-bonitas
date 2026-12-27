@@ -1,0 +1,14 @@
+---
+import { getCollection } from 'astro:content';
+const { current, group } = Astro.props;
+const all = (await getCollection('paginas')).filter((p) => p.id !== current && p.id !== 'inicio');
+const same = all.filter((p) => p.data.group === group);
+const rest = all.filter((p) => p.data.group !== group);
+const picks = [...same, ...rest].slice(0, 8);
+---
+<section class="related" aria-label="Más estilos para copiar">
+  <p class="rtitle">Más estilos y herramientas</p>
+  <div class="rgrid">
+    {picks.map((p) => <a class="rcard" href={'/' + p.id}>{p.data.nav}<span aria-hidden="true">→</span></a>)}
+  </div>
+</section>

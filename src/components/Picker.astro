@@ -1,0 +1,30 @@
+---
+const groups = [
+  { name: 'Kaomoji felices y tiernos', items: ['(◕‿◕)', '(｡♥‿♥｡)', '(≧◡≦)', 'ʕ•ᴥ•ʔ', '(っ◔◡◔)っ ♡', '(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧', '(✿◠‿◠)', '(｡•̀ᴗ-)✧', '٩(◕‿◕｡)۶', '(＾▽＾)', '(=^･ω･^=)', '(⁄ ⁄•⁄ω⁄•⁄ ⁄)'] },
+  { name: 'Kaomoji tristes y enojados', items: ['(╥﹏╥)', '(ಥ﹏ಥ)', '(｡•́︿•̀｡)', '(╯°□°）╯︵ ┻━┻', '(¬_¬)', '(ಠ_ಠ)', '(；￣Д￣)', '(︶︹︺)'] },
+  { name: 'Corazones', items: ['♡', '♥', '❤', '❥', '❣', '💕', '💖', '💗', '💞', '♡⃛', 'ღ', '❦'] },
+  { name: 'Estrellas y destellos', items: ['★', '☆', '✧', '✦', '✩', '✪', '⋆', '✨', '⭐', '･ﾟ✧', '✰', '❋'] },
+  { name: 'Flores y naturaleza', items: ['✿', '❀', '❁', '✾', '🌸', '🌷', '🌙', '☾', '☁', '☀', '❄', '🍓'] },
+  { name: 'Marcos y adornos', items: ['꧁꧂', '【】', '『』', '「」', '《》', '༺༻', '✠', '♛', '⚡', '乂', '彡', '•°•'] },
+  { name: 'Flechas y líneas', items: ['➳', '➵', '➤', '→', '⇢', '↬', '⤷', '┊', '│', '・', '⊹', '﹏'] },
+  { name: 'Mezclas de emojis', items: ['🌸✨💕', '🌙⭐️☁️', '🍓🧸🎀', '🖤⛓️🥀', '🔥💯⚡', '🎮👾🕹️', '☕📚🌿', '🦋💜✨'] },
+];
+---
+<section class="picker" aria-label="Kaomoji, símbolos y emojis para copiar">
+  {groups.map((g) => (
+    <div class="pgroup">
+      <p class="pname">{g.name}</p>
+      <div class="pitems">
+        {g.items.map((it) => <button class="pitem" type="button" data-copy={it} aria-label={`Copiar ${it}`}>{it}</button>)}
+      </div>
+    </div>
+  ))}
+  <p class="tnote">Toca cualquier símbolo para copiarlo.</p>
+</section>
+<script>
+import { copyText } from '../scripts/styles.js';
+document.querySelector('.picker').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-copy]');
+  if (b) copyText(b.dataset.copy, b);
+});
+</script>

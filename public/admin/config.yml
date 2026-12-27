@@ -1,0 +1,63 @@
+backend:
+  name: github
+  repo: adnanimdadali/letras-bonitas
+  branch: main
+
+media_folder: public/images
+public_folder: /images
+site_url: https://myletrasbonitas.com
+
+collections:
+  - name: paginas
+    label: Páginas de letras
+    label_singular: Página
+    folder: src/content/paginas
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: h1
+    summary: "{{nav}}: {{h1}}"
+    sortable_fields: [order, nav]
+    fields:
+      - { label: "Título SEO (máx. 60 caracteres)", name: title, widget: string }
+      - { label: "Meta descripción (máx. 155 caracteres)", name: description, widget: text }
+      - { label: "H1 de la página", name: h1, widget: string }
+      - { label: "Nombre en el menú", name: nav, widget: string }
+      - label: "Herramienta"
+        name: tool
+        widget: select
+        options:
+          - { label: "Conversor de letras", value: converter }
+          - { label: "Kaomoji y símbolos", value: picker }
+          - { label: "Abecedario", value: alphabet }
+      - label: "Estilo que se muestra primero"
+        name: cat
+        widget: select
+        options: [todos, cursivas, negritas, goticas, burbuja, aesthetic, pequenas, elegantes, raras, decoradas]
+      - label: "Grupo del menú"
+        name: group
+        widget: select
+        options:
+          - { label: "Página principal", value: main }
+          - { label: "Estilos", value: estilos }
+          - { label: "Redes sociales", value: redes }
+          - { label: "Juegos", value: juegos }
+          - { label: "Más", value: mas }
+      - { label: "Orden", name: order, widget: number, value_type: int }
+      - { label: "Contenido", name: body, widget: markdown }
+
+  - name: legal
+    label: Páginas legales
+    label_singular: Página legal
+    folder: src/content/legal
+    extension: md
+    format: frontmatter
+    create: true
+    identifier_field: h1
+    fields:
+      - { label: "Título SEO", name: title, widget: string }
+      - { label: "Meta descripción", name: description, widget: text }
+      - { label: "H1 de la página", name: h1, widget: string }
+      - { label: "Última actualización (AAAA-MM-DD)", name: updated, widget: string }
+      - { label: "Contenido", name: body, widget: markdown }

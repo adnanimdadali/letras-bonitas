@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+const pages = (await getCollection('paginas')).sort((a, b) => a.data.order - b.data.order);
+const url = (id) => (id === 'inicio' ? '/' : '/' + id);
+const groups = [
+  ['estilos', 'Estilos'],
+  ['redes', 'Redes sociales'],
+  ['juegos', 'Juegos'],
+  ['mas', 'Más'],
+];
+const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+---
+<header class="site-head">
+  <div class="hwrap">
+    <a class="logo" href="/" aria-label="My Letras Bonitas, inicio">
+      <span class="logo-mark" aria-hidden="true">𝓐a</span>
+      <span class="logo-text">My Letras <b>Bonitas</b></span>
+    </a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="Menú principal">
+      <a href="/" class="mlink" aria-current={current === '/' ? 'page' : undefined}>Inicio</a>
+      {groups.map(([g, label]) => (
+        <details class="drop">
+          <summary class="mlink">{label}</summary>
+          <div class="drop-panel">
+            {pages.filter((p) => p.data.group === g).map((p) => (
+              <a href={url(p.id)} aria-current={current === url(p.id) ? 'page' : undefined}>{p.data.nav}</a>
+            ))}
+          </div>
+        </details>
+      ))}
+    </nav>
+  </div>
+</header>
+<script>
+const b = document.getElementById('burger');
+const m = document.getElementById('menu');
+b.addEventListener('click', () => {
+  const open = b.getAttribute('aria-expanded') === 'true';
+  b.setAttribute('aria-expanded', String(!open));
+  m.classList.toggle('open', !open);
+});
+const drops = [...document.querySelectorAll('.drop')];
+drops.forEach((d) => d.addEventListener('toggle', () => { if (d.open) drops.forEach((o) => o !== d && (o.open = false)); }));
+document.addEventListener('click', (e) => { if (!e.target.closest('.drop')) drops.forEach((d) => (d.open = false)); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') drops.forEach((d) => (d.open = false)); });
+</script>

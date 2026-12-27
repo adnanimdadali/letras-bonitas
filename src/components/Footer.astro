@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+const pages = (await getCollection('paginas')).sort((a, b) => a.data.order - b.data.order);
+const url = (id) => (id === 'inicio' ? '/' : '/' + id);
+const cols = [
+  ['Estilos de letras', pages.filter((p) => p.data.group === 'estilos')],
+  ['Redes y juegos', pages.filter((p) => p.data.group === 'redes' || p.data.group === 'juegos')],
+  ['Más herramientas', pages.filter((p) => p.data.group === 'mas')],
+];
+const year = new Date().getFullYear();
+---
+<footer class="site-foot">
+  <div class="fwrap">
+    <div class="fbrand">
+      <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">𝓐a</span><span class="logo-text">My Letras <b>Bonitas</b></span></a>
+      <p>Conversor gratuito de letras bonitas para copiar y pegar en tus redes, chats y juegos. Sin registro y sin descargar nada.</p>
+    </div>
+    {cols.map(([title, list]) => (
+      <div class="fcol">
+        <p class="ftitle">{title}</p>
+        <ul>{list.map((p) => <li><a href={url(p.id)}>{p.data.nav}</a></li>)}</ul>
+      </div>
+    ))}
+  </div>
+  <div class="fbottom">
+    <div class="fwrap2">
+      <span>© {year} My Letras Bonitas</span>
+      <nav aria-label="Enlaces legales">
+        <a href="/acerca-de">Acerca de</a>
+        <a href="/contacto">Contacto</a>
+        <a href="/politica-de-privacidad">Privacidad</a>
+        <a href="/terminos-de-uso">Términos</a>
+      </nav>
+    </div>
+  </div>
+</footer>

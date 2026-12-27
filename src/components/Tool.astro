@@ -1,0 +1,85 @@
+---
+const { cat = 'todos' } = Astro.props;
+---
+<section class="tool" aria-label="Conversor de letras" data-cat={cat}>
+  <div class="inrow">
+    <textarea id="txt" aria-label="Escribe tu texto" placeholder="Escribe aquí tu texto">Letras Bonitas</textarea>
+    <button class="clear" id="clear" type="button" title="Borrar texto" aria-label="Borrar texto">✕</button>
+  </div>
+  <div class="opts">
+    <div class="seg" id="caseSeg" role="group" aria-label="Mayúsculas y minúsculas">
+      <button class="opt" type="button" data-case="normal" aria-pressed="true">Normal</button>
+      <button class="opt" type="button" data-case="upper" aria-pressed="false">MAYÚSCULAS</button>
+      <button class="opt" type="button" data-case="lower" aria-pressed="false">minúsculas</button>
+      <button class="opt" type="button" data-case="title" aria-pressed="false">Tipo Título</button>
+    </div>
+    <label class="sel">Adorno
+      <select id="deco">
+        <option value="">Ninguno</option>
+        <option value="✧ | ✧">✧ texto ✧</option>
+        <option value="♡ | ♡">♡ texto ♡</option>
+        <option value="꧁|꧂">꧁texto꧂</option>
+        <option value="★ | ★">★ texto ★</option>
+        <option value="【|】">【texto】</option>
+        <option value="✿ | ✿">✿ texto ✿</option>
+        <option value="☾ | ☆">☾ texto ☆</option>
+        <option value="•°• | •°•">•°• texto •°•</option>
+        <option value="⚡|⚡">⚡texto⚡</option>
+        <option value="♛ | ♛">♛ texto ♛</option>
+      </select>
+    </label>
+    <label class="chk"><input type="checkbox" id="noacc"> Quitar acentos y ñ</label>
+    <span class="count" id="count"></span>
+  </div>
+  <nav class="filters" id="filters" aria-label="Filtrar estilos"></nav>
+  <div class="results" id="results" aria-live="polite"></div>
+  <p class="tnote">La ñ y las letras con acento casi no tienen versión decorada. Activa «Quitar acentos y ñ» para que todas las letras cambien.</p>
+</section>
+
+<script>
+import { STYLES, FILTERS, copyText, esc } from '../scripts/styles.js';
+const $ = (id) => document.getElementById(id);
+const root = document.querySelector('.tool');
+const txt = $('txt'), results = $('results'), deco = $('deco'), noacc = $('noacc'), filters = $('filters'), count = $('count');
+let mode = 'normal';
+let cat = root.dataset.cat || 'todos';
+try { const t = localStorage.getItem('lb-text'); if (t !== null) txt.value = t; } catch (e) {}
+filters.innerHTML = FILTERS.map(([k, l]) => `<button class="opt" type="button" data-f="${k}" aria-pressed="${k === cat}">${l}</button>`).join('');
+const prep = () => {
+  let s = txt.value;
+  if (mode === 'upper') s = s.toLocaleUpperCase('es-MX');
+  if (mode === 'lower') s = s.toLocaleLowerCase('es-MX');
+  if (mode === 'title') s = s.toLocaleLowerCase('es-MX').replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toLocaleUpperCase('es-MX'));
+  if (noacc.checked) s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return s;
+};
+const wrap = (s) => { if (!deco.value || !s) return s; const [a, b] = deco.value.split('|'); return a + s + b; };
+let outs = [];
+const render = () => {
+  const s = prep() || 'Letras Bonitas';
+  const list = cat === 'todos' ? STYLES : [...STYLES.filter((x) => x[1] === cat), ...STYLES.filter((x) => x[1] !== cat)];
+  outs = list.map(([n, , f]) => [n, wrap(f(s))]);
+  results.innerHTML = outs.map(([n, o], i) => `<div class="card"><div class="meta"><div class="name">${esc(n)}</div><div class="out">${esc(o)}</div></div><button class="copy" type="button" data-i="${i}" data-label="Copiar">Copiar</button></div>`).join('');
+  const n = [...txt.value].length;
+  count.textContent = n ? `${n} ${n === 1 ? 'carácter' : 'caracteres'}` : '';
+  try { localStorage.setItem('lb-text', txt.value); } catch (e) {}
+};
+results.addEventListener('click', (e) => { const b = e.target.closest('.copy'); if (b) copyText(outs[b.dataset.i][1], b); });
+filters.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-f]'); if (!b) return;
+  cat = b.dataset.f;
+  filters.querySelectorAll('[data-f]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  render();
+});
+$('caseSeg').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-case]'); if (!b) return;
+  mode = b.dataset.case;
+  $('caseSeg').querySelectorAll('[data-case]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  render();
+});
+$('clear').addEventListener('click', () => { txt.value = ''; txt.focus(); render(); });
+txt.addEventListener('input', render);
+deco.addEventListener('change', render);
+noacc.addEventListener('change', render);
+render();
+</script>
