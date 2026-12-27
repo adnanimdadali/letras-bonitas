@@ -1,11 +1,11 @@
 ---
-title: "Acerca de My Letras Bonitas"
-description: "Conoce My Letras Bonitas, un conversor gratuito para escribir con letras bonitas y copiarlas en tus redes, chats y juegos."
+title: "Acerca de Mis Letras Bonitas"
+description: "Conoce Mis Letras Bonitas, un conversor gratuito para escribir con letras bonitas y copiarlas en tus redes, chats y juegos."
 h1: "Acerca de nosotros"
 updated: "2026-12-28"
 ---
 
-My Letras Bonitas nació con una idea sencilla: que cualquier persona pueda escribir su nombre, su bio o un mensaje con estilo, sin descargar apps ni saber de diseño.
+Mis Letras Bonitas nació con una idea sencilla: que cualquier persona pueda escribir su nombre, su bio o un mensaje con estilo, sin descargar apps ni saber de diseño.
 
 Hecho para quienes escriben en español, sobre todo en México, el sitio reúne más de 35 estilos de letras que funcionan en Instagram, WhatsApp, TikTok, Facebook, Discord y juegos como Free Fire.
 

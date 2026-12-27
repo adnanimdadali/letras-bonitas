@@ -1,11 +1,11 @@
 ---
-title: "Política de Privacidad | My Letras Bonitas"
-description: "Cómo My Letras Bonitas trata tu información, qué cookies usa y cuáles son tus derechos sobre tus datos personales."
+title: "Política de Privacidad | Mis Letras Bonitas"
+description: "Cómo Mis Letras Bonitas trata tu información, qué cookies usa y cuáles son tus derechos sobre tus datos personales."
 h1: "Política de privacidad"
 updated: "2026-12-28"
 ---
 
-En My Letras Bonitas respetamos tu privacidad. Esta política explica qué información se trata cuando visitas myletrasbonitas.com, para qué se usa y qué derechos tienes.
+En Mis Letras Bonitas respetamos tu privacidad. Esta política explica qué información se trata cuando visitas myletrasbonitas.com, para qué se usa y qué derechos tienes.
 
 ## El texto que escribes en el conversor
 

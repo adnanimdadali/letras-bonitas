@@ -12,7 +12,7 @@ const home = entry.id === 'inicio';
 const pageUrl = 'https://myletrasbonitas.com' + (home ? '/' : '/' + entry.id);
 const schema = home
   ? [
-      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'My Letras Bonitas', url: 'https://myletrasbonitas.com/', inLanguage: 'es-MX' },
+      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Mis Letras Bonitas', url: 'https://myletrasbonitas.com/', inLanguage: 'es-MX' },
       { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Conversor de letras bonitas', url: pageUrl, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Cualquiera', inLanguage: 'es-MX', offers: { '@type': 'Offer', price: '0', priceCurrency: 'MXN' } },
     ]
   : [

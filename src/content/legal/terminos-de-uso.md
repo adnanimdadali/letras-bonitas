@@ -1,6 +1,6 @@
 ---
-title: "Términos de Uso | My Letras Bonitas"
-description: "Condiciones para usar My Letras Bonitas y sus herramientas gratuitas de letras para copiar y pegar."
+title: "Términos de Uso | Mis Letras Bonitas"
+description: "Condiciones para usar Mis Letras Bonitas y sus herramientas gratuitas de letras para copiar y pegar."
 h1: "Términos de uso"
 updated: "2026-12-28"
 ---
@@ -21,7 +21,7 @@ Las letras Unicode dependen de cada dispositivo, app o juego. No garantizamos qu
 
 ## Contenido del sitio
 
-Los textos, el diseño y el código de My Letras Bonitas nos pertenecen. Puedes compartir enlaces a nuestras páginas, pero no copiar el sitio completo o sus textos para publicarlos como propios.
+Los textos, el diseño y el código de Mis Letras Bonitas nos pertenecen. Puedes compartir enlaces a nuestras páginas, pero no copiar el sitio completo o sus textos para publicarlos como propios.
 
 ## Enlaces externos
 

@@ -1,6 +1,6 @@
 ---
-title: "Contacto | My Letras Bonitas"
-description: "Escríbenos para sugerencias, errores o propuestas sobre My Letras Bonitas. Respondemos lo antes posible."
+title: "Contacto | Mis Letras Bonitas"
+description: "Escríbenos para sugerencias, errores o propuestas sobre Mis Letras Bonitas. Respondemos lo antes posible."
 h1: "Contacto"
 updated: "2026-12-28"
 ---
