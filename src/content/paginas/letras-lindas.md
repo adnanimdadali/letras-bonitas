@@ -31,11 +31,11 @@ Estos son los estilos tiernos que más se usan. Puedes mezclarlos, pero con uno 
 
 ### Lindas con corazoncitos
 
-Corazones antes, después o entre las letras. Son ideales para mensajes de amor o amistad: a♥m♥o♥r.
+Corazones antes, después o entre las letras. Son ideales para [mensajes de amor o amistad](/mensajes-con-letras-bonitas): a♥m♥o♥r.
 
 ### Lindas con estrellitas
 
-Las estrellitas le dan un aire mágico y alegre al texto. Quedan muy bien en nombres y en títulos de historias: ☆ 𝓛𝓾𝓬í𝓪 ☆.
+Las estrellitas le dan un aire mágico y alegre al texto. Quedan muy bien en [nombres](/nombres-con-letras-bonitas) y en títulos de historias: ☆ 𝓛𝓾𝓬í𝓪 ☆.
 
 ### Letras kawaii
 

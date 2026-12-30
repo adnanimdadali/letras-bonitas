@@ -37,7 +37,7 @@ Son mayúsculas pero del tamaño de una minúscula. Es el estilo pequeño más c
 
 ## Usos de las letras pequeñas en redes
 
-Quedan muy bien en la segunda línea de tu bio, en un pie de foto discreto o en el nombre de una historia destacada. También sirven para firmar: 𝓐𝓷𝓪 ᴄᴏɴ ᴄᴀʀɪñᴏ.
+Quedan muy bien en la segunda línea de [tu bio](/letras-para-instagram), en un pie de foto discreto o en el nombre de una historia destacada. También sirven para firmar: 𝓐𝓷𝓪 ᴄᴏɴ ᴄᴀʀɪñᴏ.
 
 ## Conclusión: textos discretos con letras chiquitas
 

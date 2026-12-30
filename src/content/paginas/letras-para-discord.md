@@ -25,11 +25,11 @@ Estas son las partes de Discord donde las letras especiales funcionan mejor.
 
 ### Nombre de usuario y apodo
 
-El nombre de usuario solo acepta letras normales, pero tu nombre visible y tu apodo en cada servidor sí aceptan letras especiales: ꧁𝓝𝓸𝓿𝓪꧂.
+El nombre de usuario solo acepta letras normales, pero [tu nombre visible](/nombres-con-letras-bonitas) y tu apodo en cada servidor sí aceptan letras especiales: ꧁𝓝𝓸𝓿𝓪꧂.
 
 ### Nombres de canales
 
-Un emoji o un símbolo al inicio de cada canal hace que tu servidor se vea ordenado: 📢・ᴀɴᴜɴᴄɪᴏꜱ o 🎮・ᴊᴜᴇɢᴏꜱ.
+[Un emoji](/kaomoji-y-simbolos) o un símbolo al inicio de cada canal hace que tu servidor se vea ordenado: 📢・ᴀɴᴜɴᴄɪᴏꜱ o 🎮・ᴊᴜᴇɢᴏꜱ.
 
 ### Mensajes y estados
 
@@ -37,7 +37,7 @@ En los mensajes puedes pegar cualquier estilo, y Discord también tiene su propi
 
 ## Estilos que funcionan en Discord
 
-Las versalitas y las letras dentro de cuadros son muy populares para canales. Para apodos, la cursiva, la gótica y los marcos son los más usados.
+[Las versalitas](/letras-pequenas) y las letras dentro de cuadros son muy populares para canales. Para apodos, [la cursiva](/letras-cursivas), [la gótica](/letras-goticas) y los marcos son los más usados.
 
 ## Conclusión: personaliza tu servidor de Discord
 

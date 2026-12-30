@@ -25,7 +25,7 @@ Estas son las partes de Facebook donde más se aprovechan las letras especiales.
 
 ### En publicaciones de Facebook
 
-Usa negritas para el título o la frase principal de tu publicación. Si vendes algo, resalta el precio o la oferta: 𝐄𝐧𝐯í𝐨 𝐠𝐫𝐚𝐭𝐢𝐬.
+Usa [negritas](/letras-negritas) para el título o la frase principal de tu publicación. Si vendes algo, resalta el precio o la oferta: 𝐄𝐧𝐯í𝐨 𝐠𝐫𝐚𝐭𝐢𝐬.
 
 ### En comentarios de Facebook
 
@@ -33,13 +33,13 @@ Un comentario con un estilo distinto se nota más entre muchos. Úsalo para feli
 
 ### En la biografía del perfil
 
-La presentación de tu perfil también acepta letras especiales. Una línea en cursiva o con símbolos la hace más personal.
+La presentación de tu perfil también acepta letras especiales. Una línea en [cursiva](/letras-cursivas) o con símbolos la hace más personal.
 
 Ten en cuenta que Facebook revisa los nombres de perfil, así que no siempre deja usar letras decoradas en el nombre principal.
 
 ## Los estilos favoritos en Facebook
 
-Las negritas sin serif y la cursiva en negrita son las que mejor se leen en el muro. Las letras con símbolos funcionan muy bien en grupos y páginas de eventos.
+Las negritas sin serif y la cursiva en negrita son las que mejor se leen en el muro. [Las letras con símbolos](/letras-con-simbolos) funcionan muy bien en grupos y páginas de eventos.
 
 ## Conclusión: publicaciones de Facebook que destacan
 

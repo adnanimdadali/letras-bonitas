@@ -33,14 +33,14 @@ Letras limpias y modernas, sin remates. Es la más fácil de leer en el celular:
 
 ### Letras de doble trazo
 
-Cada letra tiene una línea doble por dentro, como si estuviera hueca. Se usa mucho en títulos y nombres cortos: ℙ𝕣𝕠𝕞𝕠.
+Cada letra tiene una línea doble por dentro, como si estuviera hueca. Se usa mucho en [títulos](/titulos-bonitos) y nombres cortos: ℙ𝕣𝕠𝕞𝕠.
 
 ## Cuándo usar negritas en tus publicaciones
 
-Las letras negritas funcionan para títulos, precios, fechas o una palabra clave que no quieres que se pierda. En un anuncio de venta, por ejemplo, el precio en negrita se ve al instante.
+Las letras negritas funcionan para títulos, precios, fechas o una palabra clave que no quieres que se pierda. En [un anuncio de venta](/letras-para-facebook), por ejemplo, el precio en negrita se ve al instante.
 
 Evita escribir párrafos completos en negrita. Si todo resalta, nada resalta.
 
 ## Conclusión: resalta lo importante con negritas
 
-Con un par de palabras en negrita, tu mensaje se entiende más rápido. Escribe arriba, copia y úsalo donde más se necesite.
+Con un par de palabras en negrita, [tu mensaje](/mensajes-con-letras-bonitas) se entiende más rápido. Escribe arriba, copia y úsalo donde más se necesite.

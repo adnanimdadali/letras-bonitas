@@ -15,13 +15,13 @@ Es uno de los estilos más reconocibles de México y de la cultura chicana en Es
 
 ## Origen del estilo chicano
 
-Las letras cholas nacieron en los barrios mexicoamericanos de California. Se pintaban en paredes, carros y tatuajes, con trazos parecidos a la letra gótica pero con un sello propio.
+Las letras cholas nacieron en los barrios mexicoamericanos de California. Se pintaban en paredes, carros y [tatuajes](/letras-para-tatuajes), con trazos parecidos a la letra gótica pero con un sello propio.
 
 Con el tiempo se volvieron un símbolo de orgullo y de identidad. Hoy se ven en ropa, música y redes sociales.
 
 ## Cómo crear letras cholas con el generador
 
-Escribe tu texto en el cuadro de arriba. El generador te muestra estilos inspirados en la letra chola, sobre todo con trazo gótico grueso.
+Escribe tu texto en el cuadro de arriba. El generador te muestra estilos inspirados en la letra chola, sobre todo con [trazo gótico grueso](/letras-goticas).
 
 Copia el que más te guste. Para que se vea más auténtico, úsalo en una o dos palabras, no en un texto largo.
 

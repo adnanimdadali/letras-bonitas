@@ -15,9 +15,9 @@ Toca cualquier mensaje para copiarlo o escribe el tuyo en el conversor de arriba
 
 ## Cómo personalizar un mensaje con letras bonitas
 
-Escribe tu mensaje en el conversor y elige un estilo. Lo mejor es poner con letras bonitas solo la parte principal, como el saludo o el nombre.
+Escribe tu mensaje en el conversor y elige un estilo. Lo mejor es poner [con letras bonitas](/) solo la parte principal, como el saludo o el nombre.
 
-Agrega un emoji o un símbolo que vaya con la ocasión y listo. Un mensaje así se siente pensado, aunque te haya tomado un minuto.
+Agrega [un emoji](/kaomoji-y-simbolos) o un símbolo que vaya con la ocasión y listo. Un mensaje así se siente pensado, aunque te haya tomado un minuto.
 
 ## Mensajes para el día a día
 

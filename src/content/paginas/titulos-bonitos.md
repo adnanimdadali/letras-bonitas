@@ -23,11 +23,11 @@ Un título bonito en cada materia hace que tus apuntes se vean más organizados:
 
 ### Para carteles y anuncios
 
-En un cartel el título tiene que verse desde lejos. Las negritas y las burbujas negras funcionan muy bien: 𝐒𝐄 𝐑𝐄𝐍𝐓𝐀 o 🅥🅔🅝🅣🅐. Para una fiesta, algo como ✨𝓜𝓲 𝓫𝓪𝓾𝓽𝓲𝔃𝓸✨ queda precioso.
+En un cartel el título tiene que verse desde lejos. Las [negritas](/letras-negritas) y las [burbujas negras](/letras-burbuja) funcionan muy bien: 𝐒𝐄 𝐑𝐄𝐍𝐓𝐀 o 🅥🅔🅝🅣🅐. Para una fiesta, algo como ✨𝓜𝓲 𝓫𝓪𝓾𝓽𝓲𝔃𝓸✨ queda precioso.
 
 ### Para videos y redes
 
-En YouTube, TikTok o Instagram, un título con estilo ayuda a que tu contenido destaque: 𝐏𝐚𝐫𝐭𝐞 𝟏, ᴍɪ ʀᴜᴛɪɴᴀ ᴅᴇ ᴍᴀñᴀɴᴀ o ▶ 𝗧𝘂𝘁𝗼𝗿𝗶𝗮𝗹.
+En YouTube, [TikTok](/letras-para-tiktok) o [Instagram](/letras-para-instagram), un título con estilo ayuda a que tu contenido destaque: 𝐏𝐚𝐫𝐭𝐞 𝟏, ᴍɪ ʀᴜᴛɪɴᴀ ᴅᴇ ᴍᴀñᴀɴᴀ o ▶ 𝗧𝘂𝘁𝗼𝗿𝗶𝗮𝗹.
 
 ## Cómo hacer títulos bonitos
 
@@ -37,7 +37,7 @@ Si lo vas a escribir a mano, el lettering es una buena opción: dibujas cada let
 
 ## Tipos de letras para títulos
 
-Para títulos, los estilos que mejor funcionan son la negrita, la gótica, la cursiva en negrita y las burbujas. Todos se leen bien aunque sean grandes.
+Para títulos, los estilos que mejor funcionan son la negrita, [la gótica](/letras-goticas), la cursiva en negrita y las burbujas. Todos se leen bien aunque sean grandes.
 
 Las letras lettering y las muy decoradas se ven bonitas, pero úsalas en palabras cortas para que no cueste leerlas.
 

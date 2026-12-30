@@ -17,7 +17,7 @@ Sirven para tu nick, tu bio o ese comentario que quieres que todos vean.
 
 En México, chido es algo que está padre, que se ve bien. Así que las letras chidas son simplemente las que llaman la atención y le dan estilo a lo que escribes.
 
-No hay una sola forma de hacerlas. Puede ser una letra gruesa, una con símbolos o una con toque gamer: 𝘽𝙞𝙚𝙣 𝙘𝙝𝙞𝙙𝙤.
+No hay una sola forma de hacerlas. Puede ser una letra gruesa, una con símbolos o una con [toque gamer](/letras-gamer): 𝘽𝙞𝙚𝙣 𝙘𝙝𝙞𝙙𝙤.
 
 ## Cómo hacer letras chidas en segundos
 
@@ -35,15 +35,15 @@ Agregar un rayo, una corona o una estrella cambia todo. Por ejemplo: ⚡𝐑𝐄
 
 ### Chidas estilo gamer
 
-Letras gruesas, cuadradas o con marcos que se ven bien en un nick. Son las favoritas para Free Fire y otros juegos: 🅿🆁🅾.
+Letras gruesas, cuadradas o con marcos que se ven bien en un nick. Son las favoritas para [Free Fire](/letras-para-free-fire) y otros juegos: 🅿🆁🅾.
 
 ### Tu nombre con letras chidas
 
-Escribe tu nombre y prueba varios estilos. 𝕯𝖎𝖊𝖌𝖔 se ve rudo, ⓓⓘⓔⓖⓞ se ve divertido y 𝙳𝚒𝚎𝚐𝚘 se ve más serio.
+Escribe [tu nombre](/nombres-con-letras-bonitas) y prueba varios estilos. 𝕯𝖎𝖊𝖌𝖔 se ve rudo, ⓓⓘⓔⓖⓞ se ve divertido y 𝙳𝚒𝚎𝚐𝚘 se ve más serio.
 
 ## Dónde poner tus letras chidas
 
-En el nombre de tu perfil, en la bio de Instagram o TikTok, en tu estado de WhatsApp y en los nombres de grupos. También quedan muy bien en un nick de juego.
+En el nombre de tu perfil, en la [bio de Instagram](/letras-para-instagram) o TikTok, en tu estado de WhatsApp y en los nombres de grupos. También quedan muy bien en un nick de juego.
 
 ## Conclusión: escribe chido en cualquier app
 

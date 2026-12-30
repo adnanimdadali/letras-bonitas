@@ -15,7 +15,7 @@ Es perfecto cuando solo necesitas tu inicial o una letra para decorar algo.
 
 ## ¿Para qué sirve un abecedario decorado?
 
-Sirve para copiar una sola letra sin tener que escribir una palabra completa. Por ejemplo, si quieres la letra A en cursiva para tu inicial, la tomas directo de aquí: 𝓐.
+Sirve para copiar una sola letra sin tener que escribir una palabra completa. Por ejemplo, si quieres [la letra A en cursiva](/letras-cursivas) para tu inicial, la tomas directo de aquí: 𝓐.
 
 También es útil para monogramas, portadas, invitaciones o para practicar letras a mano.
 
@@ -45,7 +45,7 @@ Estos son los abecedarios más usados. Cada uno incluye mayúsculas y minúscula
 
 ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡxʏᴢ
 
-La letra q y la x en versalitas casi no cambian, porque no tienen una versión pequeña completa.
+La letra q y la x en [versalitas](/letras-pequenas) casi no cambian, porque no tienen una versión pequeña completa.
 
 ## Ideas para usar el abecedario decorado
 

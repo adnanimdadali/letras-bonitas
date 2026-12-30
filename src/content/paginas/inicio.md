@@ -41,7 +41,7 @@ Hay muchos tipos de letras y cada uno transmite algo distinto. Unos se ven delic
 
 ### Letras cursivas y caligrafía
 
-Son las que parecen escritas a mano, con trazos unidos y un poco inclinados. Quedan muy bien en nombres, frases de amor y biografías: 𝓒𝓪𝓵𝓲𝓰𝓻𝓪𝓯í𝓪.
+Son las que [parecen escritas a mano](/letras-cursivas), con trazos unidos y un poco inclinados. Quedan muy bien en nombres, frases de amor y biografías: 𝓒𝓪𝓵𝓲𝓰𝓻𝓪𝓯í𝓪.
 
 ### Letras elegantes
 
@@ -49,7 +49,7 @@ Tienen un aire fino y sencillo, sin tanto adorno. Son buena opción para invitac
 
 ### Letras aesthetic
 
-El estilo aesthetic busca verse limpio y bonito, casi como una foto bien editada. Muchas veces usa letras separadas o muy delgadas: ａｅｓｔｈｅｔｉｃ.
+[El estilo aesthetic](/letras-aesthetic) busca verse limpio y bonito, casi como una foto bien editada. Muchas veces usa letras separadas o muy delgadas: ａｅｓｔｈｅｔｉｃ.
 
 ### Letras chidas
 
@@ -57,15 +57,15 @@ Aquí entra todo lo que se ve diferente y con actitud. Son perfectas para un nic
 
 ### Letras lindas y kawaii
 
-Suaves, redonditas y muchas veces acompañadas de corazones o caritas. Se usan mucho para dedicatorias y perfiles tiernos: ♡ 𝓁𝒾𝓃𝒹𝒶 ♡.
+Suaves, redonditas y muchas veces acompañadas de corazones o caritas. Se usan mucho para dedicatorias y [perfiles tiernos](/letras-lindas): ♡ 𝓁𝒾𝓃𝒹𝒶 ♡.
 
 ### Letras negritas
 
-Sirven para resaltar una palabra o un título dentro de un texto largo. En redes, donde no siempre hay botón de negrita, son muy útiles: 𝐍𝐞𝐠𝐫𝐢𝐭𝐚𝐬.
+Sirven para resaltar una palabra o un título dentro de un texto largo. En redes, donde no siempre hay [botón de negrita](/letras-negritas), son muy útiles: 𝐍𝐞𝐠𝐫𝐢𝐭𝐚𝐬.
 
 ### Letras pequeñas
 
-Son letras chiquitas que se ven discretas, ideales para detalles en tu bio o al final de un mensaje. Hay versiones en versalitas y en superíndice: ᴘᴇǫᴜᴇñᴀꜱ.
+Son [letras chiquitas](/letras-pequenas) que se ven discretas, ideales para detalles en tu bio o al final de un mensaje. Hay versiones en versalitas y en superíndice: ᴘᴇǫᴜᴇñᴀꜱ.
 
 ### Letras burbuja
 
@@ -73,23 +73,23 @@ Cada letra queda dentro de un círculo, blanco o negro. Se ven divertidas y func
 
 ### Letras góticas y medievales
 
-Tienen ese look antiguo de los libros viejos y los letreros de otra época. Mucha gente las usa para nombres, frases con carácter o ideas de tatuaje: 𝔏𝔢𝔱𝔯𝔞𝔰 𝔤ó𝔱𝔦𝔠𝔞𝔰.
+Tienen ese look antiguo de los libros viejos y los letreros de otra época. Mucha gente las usa para nombres, frases con carácter o [ideas de tatuaje](/letras-para-tatuajes): 𝔏𝔢𝔱𝔯𝔞𝔰 𝔤ó𝔱𝔦𝔠𝔞𝔰.
 
 ### Letras cholas
 
-Vienen de la cultura chicana y del estilo de barrio, con letras gruesas y muy marcadas. Son de las favoritas para nombres y apodos: 𝕮𝖍𝖔𝖑𝖆.
+Vienen de [la cultura chicana](/letras-cholas) y del estilo de barrio, con letras gruesas y muy marcadas. Son de las favoritas para nombres y apodos: 𝕮𝖍𝖔𝖑𝖆.
 
 ### Letras graffiti
 
-Recuerdan las paredes pintadas con aerosol, con mucho volumen y fuerza. En texto para copiar se acercan con letras en bloque o burbujas negras: 🅖🅡🅐🅕🅕🅘🅣🅘.
+Recuerdan las [paredes pintadas con aerosol](/letras-graffiti), con mucho volumen y fuerza. En texto para copiar se acercan con letras en bloque o [burbujas negras](/letras-burbuja): 🅖🅡🅐🅕🅕🅘🅣🅘.
 
 ### Letras raras y fancy
 
-Mezclan símbolos de otros alfabetos para que una palabra se vea única. Son las que hacen que alguien se pregunte cómo lo escribiste: ℓєтяαѕ яαяαѕ.
+Mezclan [símbolos de otros alfabetos](/letras-raras) para que una palabra se vea única. Son las que hacen que alguien se pregunte cómo lo escribiste: ℓєтяαѕ яαяαѕ.
 
 ## Letras decoradas con símbolos y emojis
 
-A veces el estilo de la letra no es suficiente y quieres darle un toque extra. Para eso están los símbolos, que se pegan antes, después o entre las letras.
+A veces el estilo de la letra no es suficiente y quieres darle un toque extra. Para eso están [los símbolos](/letras-con-simbolos), que se pegan antes, después o entre las letras.
 
 ### Símbolos y adornos para tus letras
 
@@ -97,11 +97,11 @@ Corazones, estrellas, flores o pequeños marcos pueden cambiar por completo cóm
 
 ### Kaomoji y combinaciones de emojis
 
-Los kaomoji son caritas hechas con signos, como (◕‿◕) o (｡♥‿♥｡). Combinados con tus letras le dan personalidad a un mensaje sin que se vea recargado.
+[Los kaomoji](/kaomoji-y-simbolos) son caritas hechas con signos, como (◕‿◕) o (｡♥‿♥｡). Combinados con tus letras le dan personalidad a un mensaje sin que se vea recargado.
 
 ## El abecedario completo con estilo
 
-Si solo necesitas una letra, por ejemplo tu inicial, tener el abecedario completo a la mano es lo más práctico. Así se ve en algunos estilos:
+Si solo necesitas una letra, por ejemplo tu inicial, tener [el abecedario completo](/abecedario-letras-bonitas) a la mano es lo más práctico. Así se ve en algunos estilos:
 
 𝓐𝓑𝓒𝓓𝓔𝓕𝓖𝓗𝓘𝓙𝓚𝓛𝓜𝓝𝓞𝓟𝓠𝓡𝓢𝓣𝓤𝓥𝓦𝓧𝓨𝓩
 
@@ -121,11 +121,11 @@ Es donde más se usan. Quedan muy bien en el nombre del perfil, en la bio y en l
 
 ### TikTok
 
-Puedes ponerlas en tu bio, en la descripción de tus videos y en los comentarios. Un nombre con letras distintas ayuda a que te reconozcan cuando alguien entra a tu perfil.
+Puedes ponerlas en tu bio, en [la descripción de tus videos](/letras-para-tiktok) y en los comentarios. Un nombre con letras distintas ayuda a que te reconozcan cuando alguien entra a tu perfil.
 
 ### WhatsApp
 
-WhatsApp ya trae negrita, cursiva y tachado, pero son pocos estilos. Con las letras para copiar puedes cambiar tu nombre, tu info y tus estados para que se vean diferentes.
+[WhatsApp](/letras-para-whatsapp) ya trae negrita, cursiva y tachado, pero son pocos estilos. Con las letras para copiar puedes cambiar tu nombre, tu info y tus estados para que se vean diferentes.
 
 ### Facebook
 
@@ -133,7 +133,7 @@ Funcionan en publicaciones, comentarios y en la descripción de tu perfil. Úsal
 
 ### Discord
 
-Son populares para apodos dentro de un servidor y para los nombres de los canales. Le dan un estilo propio a tu comunidad sin necesidad de bots.
+Son populares para apodos dentro de [un servidor](/letras-para-discord) y para los nombres de los canales. Le dan un estilo propio a tu comunidad sin necesidad de bots.
 
 ### Twitter / X y YouTube
 
@@ -141,25 +141,25 @@ En X sirven para tu nombre y para destacar una palabra en un post. En YouTube la
 
 ## Letras para Free Fire y otros juegos
 
-En Free Fire, PUBG y otros juegos, tu nick es lo primero que ven los demás. Por eso tantos buscan nombres para Free Fire que se recuerden, como ꧁𝓓𝓪𝓷𝓲𝓮𝓵꧂.
+En Free Fire, PUBG y otros juegos, tu nick es lo primero que ven los demás. Por eso tantos buscan [nombres para Free Fire](/letras-para-free-fire) que se recuerden, como ꧁𝓓𝓪𝓷𝓲𝓮𝓵꧂.
 
 Antes de decidirte, pruébalo en el juego. Algunos juegos no aceptan ciertos símbolos o tienen un límite corto de caracteres, y cada letra decorada puede contar como más de una.
 
 ## Cómo escribir tu nombre con estilo
 
-Tu nombre es lo que más vas a escribir con estas letras, así que vale la pena probar varias opciones. Escríbelo en el conversor y compara cómo se ve en cursiva, en negrita o con adornos.
+[Tu nombre](/nombres-con-letras-bonitas) es lo que más vas a escribir con estas letras, así que vale la pena probar varias opciones. Escríbelo en el conversor y compara cómo se ve en cursiva, en negrita o con adornos.
 
 Por ejemplo, 𝓢𝓸𝓯í𝓪 transmite algo muy distinto que 𝐒𝐨𝐟í𝐚. Elige el que vaya con tu personalidad o con el lugar donde lo vas a usar.
 
 ## Letras para títulos y portadas
 
-Un título bonito hace que tus apuntes, carteles o publicaciones se vean más cuidados. Sirve igual para la portada de un cuaderno que para el encabezado de un post.
+[Un título bonito](/titulos-bonitos) hace que tus apuntes, carteles o publicaciones se vean más cuidados. Sirve igual para la portada de un cuaderno que para el encabezado de un post.
 
-Un ejemplo rápido: 𝐀𝐩𝐮𝐧𝐭𝐞𝐬 𝐝𝐞 𝐇𝐢𝐬𝐭𝐨𝐫𝐢𝐚. Para títulos, los estilos en negrita y los góticos suelen leerse mejor que los muy adornados.
+Un ejemplo rápido: 𝐀𝐩𝐮𝐧𝐭𝐞𝐬 𝐝𝐞 𝐇𝐢𝐬𝐭𝐨𝐫𝐢𝐚. Para títulos, los estilos en negrita y [los góticos](/letras-goticas) suelen leerse mejor que los muy adornados.
 
 ## Mensajes con letras bonitas para cada ocasión
 
-Un mensaje normal se vuelve especial cuando lo escribes con otras letras. Funciona para un buenos días, una felicitación o un gracias que quieres que se note.
+[Un mensaje normal](/mensajes-con-letras-bonitas) se vuelve especial cuando lo escribes con otras letras. Funciona para un buenos días, una felicitación o un gracias que quieres que se note.
 
 Prueba con algo como 𝓕𝓮𝓵𝓲𝔃 𝓬𝓾𝓶𝓹𝓵𝓮𝓪ñ𝓸𝓼 ♡ o 𝓑𝓾𝓮𝓷𝓸𝓼 𝓭í𝓪𝓼 ☀. Cumpleaños, Navidad, bodas o un simple te quiero: siempre hay un estilo que le queda.
 
@@ -197,7 +197,7 @@ La bio, el nombre de usuario y los nicks tienen un espacio limitado. Algunas let
 
 Se usan como si fueran lo mismo, pero no lo son. Una fuente es un archivo con un diseño de letra, como las que eliges en Word o en Canva. La tipografía es el arte de elegir y acomodar esas letras en un diseño.
 
-Las letras Unicode, en cambio, ya vienen dentro de tu celular. Por eso una letra cursiva en Word no se puede pegar en Instagram, pero las letras de este conversor sí.
+Las letras Unicode, en cambio, ya vienen dentro de tu celular. Por eso una letra cursiva en Word no se puede pegar en [Instagram](/letras-para-instagram), pero las letras de este conversor sí.
 
 Si lo que buscas son tipos de letras para escribir a mano, en un cuaderno o en un cartel, ahí sí entra la tipografía. Para redes y chats, lo tuyo son las letras Unicode.
 

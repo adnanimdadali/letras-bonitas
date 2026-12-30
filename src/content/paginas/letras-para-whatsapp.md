@@ -25,11 +25,11 @@ También puedes mantener presionado el texto que escribiste y elegir el formato 
 
 ### Estilos para copiar y pegar en tus chats
 
-Si quieres más que eso, escribe tu mensaje en el conversor de arriba y copia el estilo. Así puedes mandar 𝓑𝓾𝓮𝓷𝓸𝓼 𝓭í𝓪𝓼, ⓗⓞⓛⓐ o 𝕱𝖊𝖑𝖎𝖟 𝖋𝖎𝖓𝖉𝖊.
+Si quieres más que eso, escribe [tu mensaje](/mensajes-con-letras-bonitas) en el conversor de arriba y copia el estilo. Así puedes mandar 𝓑𝓾𝓮𝓷𝓸𝓼 𝓭í𝓪𝓼, ⓗⓞⓛⓐ o 𝕱𝖊𝖑𝖎𝖟 𝖋𝖎𝖓𝖉𝖊.
 
 ## Letras para estados y nombre de WhatsApp
 
-Tu nombre de perfil acepta letras especiales, así que tus contactos lo verán con estilo. En los estados de texto, una frase corta en cursiva o en negrita se ve mucho mejor.
+[Tu nombre de perfil](/nombres-con-letras-bonitas) acepta letras especiales, así que tus contactos lo verán con estilo. En los estados de texto, una frase corta en [cursiva](/letras-cursivas) o en negrita se ve mucho mejor.
 
 Un truco que muchos usan es el texto invisible, para mandar un mensaje que parece vacío o dejar un espacio en blanco en el nombre.
 
@@ -37,7 +37,7 @@ Un truco que muchos usan es el texto invisible, para mandar un mensaje que parec
 
 La info es ese texto corto debajo de tu nombre. Prueba con algo como ᴏᴄᴜᴘᴀᴅᴏ, ꜱᴏʟᴏ ᴇᴍᴇʀɢᴇɴᴄɪᴀꜱ o 𝓓𝓲𝓸𝓼 𝓮𝓼 𝓫𝓾𝓮𝓷𝓸 ☁.
 
-Para negocios, una línea en negrita con tu horario se ve profesional: 𝐋𝐮𝐧𝐞𝐬 𝐚 𝐬á𝐛𝐚𝐝𝐨, 𝟗 𝐚 𝟔.
+Para negocios, una línea en [negrita](/letras-negritas) con tu horario se ve profesional: 𝐋𝐮𝐧𝐞𝐬 𝐚 𝐬á𝐛𝐚𝐝𝐨, 𝟗 𝐚 𝟔.
 
 ## Conclusión: chats de WhatsApp con más estilo
 

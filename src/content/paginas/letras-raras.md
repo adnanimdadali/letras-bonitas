@@ -15,7 +15,7 @@ Son perfectas para un nombre que se recuerde o un comentario que llame la atenci
 
 ## Por qué estas letras se ven tan raras
 
-Muchas de estas letras en realidad son símbolos de otros alfabetos, como el griego o el cirílico, que se parecen a nuestras letras. Por ejemplo, яαяσ usa caracteres que no son del español.
+Muchas de estas letras en realidad son [símbolos de otros alfabetos](/letras-con-simbolos), como el griego o el cirílico, que se parecen a nuestras letras. Por ejemplo, яαяσ usa caracteres que no son del español.
 
 Otras usan marcas especiales que se ponen encima o debajo de cada letra para tacharla, subrayarla o darle efecto.
 
@@ -39,7 +39,7 @@ Una línea encima o debajo del texto. Lo tachado sirve para bromas o cambios de 
 
 ### Letras con efecto glitch
 
-Parecen una pantalla con falla, con marcas encimadas. Se usan en perfiles gamer y de misterio: e̷̴r̷̴r̷̴o̷̴r̷̴.
+Parecen una pantalla con falla, con marcas encimadas. Se usan en [perfiles gamer](/letras-gamer) y de misterio: e̷̴r̷̴r̷̴o̷̴r̷̴.
 
 ### Letras dentro de círculos y cuadros
 
@@ -51,7 +51,7 @@ Usan caracteres japoneses que se parecen a nuestras letras. Se ven muy originale
 
 ## Dónde usar letras diferentes
 
-Funcionan en nombres de perfil, nicks de juegos, títulos de historias y comentarios. Para mensajes largos o importantes, mejor usa texto normal y deja lo raro para el detalle.
+Funcionan en nombres de perfil, nicks de juegos, [títulos de historias](/titulos-bonitos) y comentarios. Para mensajes largos o importantes, mejor usa texto normal y deja lo raro para el detalle.
 
 ## Conclusión: destaca con letras únicas
 

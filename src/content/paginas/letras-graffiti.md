@@ -17,7 +17,7 @@ Son letras con fuerza, inspiradas en el arte de las calles.
 
 El graffiti nació en las calles, pintado con aerosol en paredes y trenes. Sus letras son gruesas, con volumen y muchas veces encimadas unas con otras.
 
-En texto para copiar no se puede pintar, pero sí se acerca mucho con letras en bloque, burbujas negras y estilos góticos gruesos: 🅖🅡🅐🅕🅕🅘🅣🅘.
+En texto para copiar no se puede pintar, pero sí se acerca mucho con letras en bloque, [burbujas negras](/letras-burbuja) y estilos góticos gruesos: 🅖🅡🅐🅕🅕🅘🅣🅘.
 
 ## Cómo crear texto estilo graffiti
 
@@ -35,11 +35,11 @@ Letras redondas y llenas, como las del graffiti clásico de burbuja: 🅒🅡�
 
 ### Graffiti con estilo cholo
 
-Letras góticas gruesas que recuerdan los murales de barrio y la placa de cada crew: 𝕭𝖆𝖗𝖗𝖎𝖔 o 𝕻𝖑𝖆𝖈𝖆.
+[Letras góticas gruesas](/letras-goticas) que recuerdan los murales de barrio y la placa de cada crew: 𝕭𝖆𝖗𝖗𝖎𝖔 o 𝕻𝖑𝖆𝖈𝖆.
 
 ## Dónde usar letras graffiti
 
-Quedan muy bien en el nombre de tu perfil, en nicks de juegos y en los títulos de videos de música o de skate. También sirven como idea para un boceto que luego pintes a mano.
+Quedan muy bien en el nombre de tu perfil, en [nicks de juegos](/letras-gamer) y en los títulos de videos de música o de skate. También sirven como idea para un boceto que luego pintes a mano.
 
 ## Conclusión: el arte urbano en tu texto
 

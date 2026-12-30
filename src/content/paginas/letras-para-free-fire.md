@@ -17,7 +17,7 @@ Si no sabes qué nombre ponerte, aquí también encuentras ideas de nombres para
 
 Primero piensa en una palabra corta que te represente: tu apodo, un animal o algo que te guste. Escríbela en el generador y revisa los estilos.
 
-Algunos nombres para Free Fire que funcionan bien: ꧁𝓛𝓸𝓫𝓸꧂, ★𝕽𝖊𝖞★, ꜱᴏᴍʙʀᴀ✓ o 『𝐅𝐄𝐍𝐈𝐗』.
+Algunos [nombres para Free Fire](/nombres-con-letras-bonitas) que funcionan bien: ꧁𝓛𝓸𝓫𝓸꧂, ★𝕽𝖊𝖞★, ꜱᴏᴍʙʀᴀ✓ o 『𝐅𝐄𝐍𝐈𝐗』.
 
 ## Estilos de letras para Free Fire
 
@@ -25,7 +25,7 @@ Estos son los estilos que más se ven en los nicks de Free Fire.
 
 ### Nicks con letras pequeñas
 
-Las versalitas ocupan poco y se ven limpias. Son perfectas si tu nombre es un poco largo: ʟᴏʙᴏ ꜱᴏʟɪᴛᴀʀɪᴏ.
+[Las versalitas](/letras-pequenas) ocupan poco y se ven limpias. Son perfectas si tu nombre es un poco largo: ʟᴏʙᴏ ꜱᴏʟɪᴛᴀʀɪᴏ.
 
 ### Nicks con símbolos
 
@@ -33,7 +33,7 @@ Los marcos y las coronas son los favoritos de los jugadores: ꧁Á𝓷𝓰𝓮�
 
 ### Nicks con estilo gótico
 
-La gótica en negrita da un look rudo y serio, ideal para jugadores competitivos o clanes: 𝕾𝖎𝖈𝖆𝖗𝖎𝖔.
+[La gótica en negrita](/letras-goticas) da un look rudo y serio, ideal para jugadores competitivos o clanes: 𝕾𝖎𝖈𝖆𝖗𝖎𝖔.
 
 ## Cómo pegar tu nick en Free Fire
 

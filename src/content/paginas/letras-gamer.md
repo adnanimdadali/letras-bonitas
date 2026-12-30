@@ -21,9 +21,9 @@ Además, muchos nombres normales ya están ocupados. Con letras especiales puede
 
 ## Cómo hacer un nick con letras gamer
 
-Escribe tu nick en el generador y revisa los estilos. Los cuadros, las negritas y los marcos son los que más se usan en juegos.
+Escribe tu nick en el generador y revisa los estilos. Los cuadros, [las negritas](/letras-negritas) y los marcos son los que más se usan en juegos.
 
-Si no tienes idea, el generador de nombres te puede dar sugerencias para empezar. Luego solo copias, pegas y guardas.
+Si no tienes idea, [el generador de nombres](/nombres-con-letras-bonitas) te puede dar sugerencias para empezar. Luego solo copias, pegas y guardas.
 
 ## Letras para tus juegos favoritos
 
@@ -31,7 +31,7 @@ Cada juego acepta caracteres distintos. Esto es lo que funciona mejor en los má
 
 ### Letras para PUBG
 
-PUBG acepta muchos símbolos y letras especiales en el nombre. Los nicks con marcos y letras pequeñas son muy comunes: 乂𝐃𝐀𝐑𝐊乂 o ɢʜᴏꜱᴛ彡.
+PUBG acepta muchos símbolos y letras especiales en el nombre. Los nicks con marcos y [letras pequeñas](/letras-pequenas) son muy comunes: 乂𝐃𝐀𝐑𝐊乂 o ɢʜᴏꜱᴛ彡.
 
 ### Letras para otros juegos móviles
 

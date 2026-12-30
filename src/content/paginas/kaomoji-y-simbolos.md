@@ -21,7 +21,7 @@ Como son texto, se ven igual en casi todos los celulares y no cambian de diseño
 
 ## Cómo copiar símbolos y kaomoji
 
-Toca el kaomoji, el símbolo o el emoji que quieras y se copiará al instante. Luego pégalo en tu chat, tu bio o tu publicación.
+Toca el kaomoji, el símbolo o el emoji que quieras y se copiará al instante. Luego pégalo en [tu chat](/letras-para-whatsapp), tu bio o tu publicación.
 
 Puedes copiar varios seguidos y combinarlos con las letras de nuestro conversor.
 
@@ -43,10 +43,10 @@ Combinaciones que ya se ven bien juntas, como 🌸✨💕, 🌙⭐️☁️ o �
 
 ## Ideas para decorar tu bio con símbolos
 
-Usa un símbolo al inicio de cada línea de tu bio para que se vea ordenada: ☾ tu ciudad, ✧ lo que te gusta, ♡ una frase corta. Queda limpio y bonito.
+Usa un símbolo al inicio de cada línea de [tu bio](/letras-para-instagram) para que se vea ordenada: ☾ tu ciudad, ✧ lo que te gusta, ♡ una frase corta. Queda limpio y bonito.
 
 Un kaomoji al final le da un toque divertido sin ocupar mucho espacio.
 
 ## Conclusión: mezcla letras, símbolos y emojis
 
-Con kaomoji, símbolos y emojis puedes decorar cualquier texto en segundos. Copia tus favoritos y combínalos con tus letras bonitas.
+Con kaomoji, símbolos y emojis puedes decorar cualquier texto en segundos. Copia tus favoritos y combínalos con [tus letras bonitas](/).

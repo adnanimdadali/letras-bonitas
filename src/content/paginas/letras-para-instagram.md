@@ -35,17 +35,17 @@ En la bio lo ideal es una letra clara para tu nombre y otra más discreta para l
 
 ### Fuentes para publicaciones y comentarios
 
-Usa negritas para el título de tu publicación y deja el resto en texto normal. Así se lee rápido y destaca lo importante: 𝐍𝐮𝐞𝐯𝐨 𝐩𝐨𝐬𝐭.
+Usa [negritas](/letras-negritas) para el título de tu publicación y deja el resto en texto normal. Así se lee rápido y destaca lo importante: 𝐍𝐮𝐞𝐯𝐨 𝐩𝐨𝐬𝐭.
 
 ### Fuentes para historias
 
-Las historias ya tienen sus propias fuentes, pero puedes pegar letras Unicode para algo distinto. Son muy útiles en los títulos de tus historias destacadas: ｖｉａｊｅｓ.
+Las historias ya tienen sus propias fuentes, pero puedes pegar letras Unicode para algo distinto. Son muy útiles en [los títulos de tus historias](/titulos-bonitos) destacadas: ｖｉａｊｅｓ.
 
 ## Ideas de bio para Instagram
 
-Una buena bio es corta y dice quién eres. Prueba con tu nombre en cursiva, una línea sobre lo que haces y un símbolo al final: 𝓢𝓸𝓯í𝓪 ☾ estudiante de diseño ✧ CDMX.
+Una buena bio es corta y dice quién eres. Prueba con tu nombre en [cursiva](/letras-cursivas), una línea sobre lo que haces y un símbolo al final: 𝓢𝓸𝓯í𝓪 ☾ estudiante de diseño ✧ CDMX.
 
-Si todavía no tienes usuario, también puedes buscar ideas de nombres para Instagram combinando tu nombre con algo que te guste, como sofi.dibuja o el.viajero.mx.
+Si todavía no tienes usuario, también puedes buscar [ideas de nombres para Instagram](/nombres-con-letras-bonitas) combinando tu nombre con algo que te guste, como sofi.dibuja o el.viajero.mx.
 
 ## Consejos para tus fuentes de Instagram
 

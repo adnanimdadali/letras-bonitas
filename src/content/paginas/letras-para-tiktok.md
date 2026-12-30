@@ -25,15 +25,15 @@ Estos son los lugares donde las letras especiales se ven mejor dentro de TikTok.
 
 ### Nombre y bio de TikTok
 
-Tu nombre visible acepta letras especiales, aunque tu usuario no. La bio es corta, así que elige una frase y un estilo que se lean de un vistazo: 𝓜𝓪𝓻𝓲𝓸 ✦ ᴠɪᴅᴇᴏꜱ ᴅᴇ ᴄᴏᴄɪɴᴀ.
+[Tu nombre visible](/nombres-con-letras-bonitas) acepta letras especiales, aunque tu usuario no. La bio es corta, así que elige una frase y un estilo que se lean de un vistazo: 𝓜𝓪𝓻𝓲𝓸 ✦ ᴠɪᴅᴇᴏꜱ ᴅᴇ ᴄᴏᴄɪɴᴀ.
 
 ### Descripciones y comentarios
 
-Una palabra en negrita al inicio de tu descripción atrae la mirada. En los comentarios, un estilo distinto hace que el tuyo destaque entre cientos: 𝐏𝐚𝐫𝐭𝐞 𝟐.
+Una palabra en [negrita](/letras-negritas) al inicio de tu descripción atrae la mirada. En los comentarios, un estilo distinto hace que el tuyo destaque entre cientos: 𝐏𝐚𝐫𝐭𝐞 𝟐.
 
 ## Estilos que mejor se ven en TikTok
 
-La cursiva en negrita y las versalitas son las que mejor se leen en la pantalla del celular. Las letras burbuja y los marcos funcionan bien en nombres cortos.
+[La cursiva en negrita](/letras-cursivas) y las versalitas son las que mejor se leen en la pantalla del celular. [Las letras burbuja](/letras-burbuja) y los marcos funcionan bien en nombres cortos.
 
 Evita los estilos con efecto glitch en textos largos, porque cuestan trabajo leerse mientras alguien hace scroll.
 

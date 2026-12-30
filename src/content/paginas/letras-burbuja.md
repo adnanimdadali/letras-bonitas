@@ -33,11 +33,11 @@ El círculo está relleno y la letra queda en blanco. Se ve más fuerte y llamat
 
 ### Burbuja para encabezados
 
-Una palabra en burbuja arriba de una publicación funciona como título. Por ejemplo, 🅝🅔🅦 antes de anunciar algo nuevo.
+Una palabra en burbuja arriba de una publicación funciona [como título](/titulos-bonitos). Por ejemplo, 🅝🅔🅦 antes de anunciar algo nuevo.
 
 ## Ideas para usar letras burbuja
 
-Úsalas en el nombre de tu perfil, en un título de historia destacada o para marcar secciones en tu bio. También quedan bien en tu nick de juego si es corto.
+Úsalas en el nombre de tu perfil, en un título de historia destacada o para marcar secciones en tu bio. También quedan bien en [tu nick de juego](/letras-gamer) si es corto.
 
 ## Conclusión: textos redondos que llaman la atención
 

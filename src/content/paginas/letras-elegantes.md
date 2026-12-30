@@ -31,7 +31,7 @@ Estos tres estilos cubren casi cualquier ocasión, desde lo romántico hasta lo 
 
 ### Script elegante
 
-Curvas suaves que parecen hechas a mano. Es perfecto para nombres, invitaciones y frases de amor: 𝒮𝒾ℯ𝓂𝓅𝓇ℯ 𝒿𝓊𝓃𝓉ℴ𝓈.
+Curvas suaves que [parecen hechas a mano](/letras-cursivas). Es perfecto para nombres, invitaciones y frases de amor: 𝒮𝒾ℯ𝓂𝓅𝓇ℯ 𝒿𝓊𝓃𝓉ℴ𝓈.
 
 ### Elegante con serif clásica
 
@@ -49,4 +49,4 @@ Para la fecha, la hora y el lugar, deja texto normal. Así la invitación se ve 
 
 ## Conclusión: elegancia para cada ocasión
 
-Las letras elegantes funcionan cuando quieres que tu mensaje se vea cuidado sin exagerar. Elige un estilo, úsalo en lo importante y deja que el resto respire.
+Las letras elegantes funcionan cuando quieres que [tu mensaje](/mensajes-con-letras-bonitas) se vea cuidado sin exagerar. Elige un estilo, úsalo en lo importante y deja que el resto respire.

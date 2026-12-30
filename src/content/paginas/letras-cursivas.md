@@ -43,17 +43,17 @@ Imita la letra hecha con pluma y tinta, con trazos que cambian de grosor. Es per
 
 ### Cursiva manuscrita e inclinada
 
-Es la que más se parece a la letra de cuaderno. Si buscas el abecedario en cursiva para practicar o para copiar una letra suelta, este estilo te sirve como guía.
+Es la que más se parece a la letra de cuaderno. Si buscas [el abecedario en cursiva](/abecedario-letras-bonitas) para practicar o para copiar una letra suelta, este estilo te sirve como guía.
 
 ## Nombres en letra cursiva
 
-Un nombre en cursiva se ve elegante y cercano a la vez. Escribe el tuyo en el conversor y compara las versiones hasta encontrar la que va contigo.
+[Un nombre en cursiva](/nombres-con-letras-bonitas) se ve elegante y cercano a la vez. Escribe el tuyo en el conversor y compara las versiones hasta encontrar la que va contigo.
 
-Algunos ejemplos: 𝓒𝓪𝓶𝓲𝓵𝓪, 𝓜𝓪𝓽𝓮𝓸 o 𝒳𝒾𝓂ℯ𝓃𝒶. Quedan muy bien en Instagram, en TikTok y como firma al final de un mensaje.
+Algunos ejemplos: 𝓒𝓪𝓶𝓲𝓵𝓪, 𝓜𝓪𝓽𝓮𝓸 o 𝒳𝒾𝓂ℯ𝓃𝒶. Quedan muy bien en [Instagram](/letras-para-instagram), en [TikTok](/letras-para-tiktok) y como firma al final de un mensaje.
 
 ## Dónde usar la letra cursiva
 
-Funciona en casi cualquier app que acepte texto: Instagram, TikTok, Facebook, Discord y juegos. También puedes poner cursiva en WhatsApp, en tu nombre, tu info o tus estados.
+Funciona en casi cualquier app que acepte texto: Instagram, TikTok, Facebook, Discord y juegos. También puedes poner [cursiva en WhatsApp](/letras-para-whatsapp), en tu nombre, tu info o tus estados.
 
 Para trabajos en la compu es distinto. Si necesitas letra cursiva en Word, ahí lo que cambias es la fuente desde el menú, no estos caracteres.
 

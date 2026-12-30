@@ -17,7 +17,7 @@ Es el estilo de los libros antiguos y los letreros con carácter, y queda muy bi
 
 La letra gótica nació en Europa en la Edad Media. Los monjes la usaban para copiar libros a mano, con trazos gruesos y angulosos.
 
-Hoy las letras góticas se ven en tatuajes, logos y portadas de discos, porque transmiten fuerza y tradición: 𝔗𝔯𝔞𝔡𝔦𝔠𝔦ó𝔫.
+Hoy las letras góticas se ven en [tatuajes](/letras-para-tatuajes), logos y portadas de discos, porque transmiten fuerza y tradición: 𝔗𝔯𝔞𝔡𝔦𝔠𝔦ó𝔫.
 
 ## Cómo generar texto gótico
 
@@ -35,11 +35,11 @@ Trazos finos y angulosos, como en los manuscritos antiguos: 𝔊𝔲𝔞𝔡𝔞
 
 ### Gótica en negrita
 
-La misma forma pero más gruesa y marcada. Es la favorita para nombres y apodos: 𝕲𝖚𝖆𝖉𝖆𝖑𝖚𝖕𝖊.
+La misma forma pero más gruesa y marcada. Es la favorita para [nombres y apodos](/nombres-con-letras-bonitas): 𝕲𝖚𝖆𝖉𝖆𝖑𝖚𝖕𝖊.
 
 ### Letras medievales y antiguas
 
-Si buscas un look todavía más antiguo, combina la gótica con símbolos como ✠ o ☩. Se ve como un sello de otra época: ✠ 𝕽𝖊𝖎𝖓𝖔 ✠.
+Si buscas un look todavía más antiguo, combina la gótica con [símbolos](/letras-con-simbolos) como ✠ o ☩. Se ve como un sello de otra época: ✠ 𝕽𝖊𝖎𝖓𝖔 ✠.
 
 ## Dónde usar las letras góticas
 

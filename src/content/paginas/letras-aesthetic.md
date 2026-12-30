@@ -23,7 +23,7 @@ Un ejemplo sencillo: ｓｏｆｔ　ｖｉｂｅｓ o ʙᴜᴇɴᴀꜱ ᴠɪʙʀ
 
 Escribe tu frase en el cuadro de arriba. El generador te muestra varias versiones aesthetic al mismo tiempo.
 
-Copia la que te guste y, si quieres, agrégale uno o dos símbolos aesthetic al principio y al final. Con eso tu texto queda listo para pegar.
+Copia la que te guste y, si quieres, agrégale uno o dos [símbolos aesthetic](/letras-con-simbolos) al principio y al final. Con eso tu texto queda listo para pegar.
 
 ## Estilos aesthetic más usados
 
@@ -43,13 +43,13 @@ Las versalitas y el superíndice le dan un aire discreto y moderno. Funcionan mu
 
 ## Ideas aesthetic para tu bio
 
-Una bio aesthetic suele ser corta y con mucho espacio. Prueba con tu nombre en un estilo, una frase corta en otro y un par de símbolos.
+Una bio aesthetic suele ser corta y con mucho espacio. Prueba con [tu nombre](/nombres-con-letras-bonitas) en un estilo, una frase corta en otro y un par de símbolos.
 
 Por ejemplo: 𝓐𝓷𝓭𝓻𝓮𝓪 ☾ en la primera línea y ꜰᴏᴛᴏꜱ ʏ ʀᴇᴄᴜᴇʀᴅᴏꜱ en la segunda. Simple y bonito.
 
 ## ¿Dónde se pueden usar las letras aesthetic?
 
-Se ven muy bien en Instagram, TikTok y Pinterest, sobre todo en la bio y en los títulos de historias destacadas. También funcionan en el nombre de tus playlists o en un estado de WhatsApp.
+Se ven muy bien en [Instagram](/letras-para-instagram), [TikTok](/letras-para-tiktok) y Pinterest, sobre todo en la bio y en los títulos de historias destacadas. También funcionan en el nombre de tus playlists o en un estado de WhatsApp.
 
 ## Conclusión: dale un toque aesthetic a tu perfil
 

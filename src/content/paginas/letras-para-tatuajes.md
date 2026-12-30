@@ -25,7 +25,7 @@ Estos son los tres estilos más pedidos para tatuajes de texto.
 
 ### Cursiva para tatuajes
 
-Fina y elegante, perfecta para nombres de hijos, fechas o frases de amor: 𝓢𝓲𝓮𝓶𝓹𝓻𝓮 𝓬𝓸𝓷𝓶𝓲𝓰𝓸.
+Fina y [elegante](/letras-elegantes), perfecta para nombres de hijos, fechas o [frases de amor](/mensajes-con-letras-bonitas): 𝓢𝓲𝓮𝓶𝓹𝓻𝓮 𝓬𝓸𝓷𝓶𝓲𝓰𝓸.
 
 ### Gótica para tatuajes
 

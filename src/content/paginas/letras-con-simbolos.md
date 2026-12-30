@@ -17,7 +17,7 @@ Un par de símbolos bien elegidos pueden hacer que un nombre o una frase se vea 
 
 Una letra decorada es tu texto con símbolos alrededor o entre las letras. No cambia lo que dices, pero sí cómo se ve: ✿ 𝓜𝓪𝓻𝓲𝓪𝓷𝓪 ✿.
 
-Los símbolos aesthetic, como ☾, ✧ o ♡, son los más usados porque combinan con casi cualquier estilo.
+[Los símbolos aesthetic](/letras-aesthetic), como ☾, ✧ o ♡, son los más usados porque combinan con casi cualquier estilo.
 
 ## Cómo decorar tu texto con símbolos
 
@@ -31,7 +31,7 @@ Estas son las decoraciones que más se ven en perfiles y mensajes.
 
 ### Corazones alrededor del texto
 
-Ideales para mensajes de amor, amistad o perfiles tiernos: ♡ 𝓂𝒾 𝒶𝓂ℴ𝓇 ♡ o ❤ 𝐓𝐞 𝐪𝐮𝐢𝐞𝐫𝐨 ❤.
+Ideales para [mensajes de amor](/mensajes-con-letras-bonitas), amistad o [perfiles tiernos](/letras-lindas): ♡ 𝓂𝒾 𝒶𝓂ℴ𝓇 ♡ o ❤ 𝐓𝐞 𝐪𝐮𝐢𝐞𝐫𝐨 ❤.
 
 ### Estrellas alrededor del texto
 
@@ -39,7 +39,7 @@ Le dan un toque brillante y alegre: ★ 𝓔𝓼𝓽𝓻𝓮𝓵𝓵𝓪 ★ o �
 
 ### Marcos para tus letras
 
-Los marcos encierran tu texto y lo hacen ver como un título. Son muy usados en nicks: ꧁𝓐𝓵𝓮𝔁𝓪꧂ o 【𝐕𝐈𝐏】.
+Los marcos encierran tu texto y lo hacen ver como [un título](/titulos-bonitos). Son muy usados en nicks: ꧁𝓐𝓵𝓮𝔁𝓪꧂ o 【𝐕𝐈𝐏】.
 
 ### Letras unidas por símbolos
 
@@ -47,7 +47,7 @@ Un símbolo entre cada letra crea un efecto muy original: a♥m♥o♥r o L★u�
 
 ## Ideas de textos decorados
 
-Prueba con tu nombre entre flores para tu bio, una frase con estrellas para una historia o tu nick dentro de un marco. Para fechas especiales, un corazón o un copo de nieve ❄ le dan el toque perfecto.
+Prueba con [tu nombre](/nombres-con-letras-bonitas) entre flores para tu bio, una frase con estrellas para una historia o tu nick dentro de un marco. Para fechas especiales, un corazón o un copo de nieve ❄ le dan el toque perfecto.
 
 ## Conclusión: decora tus mensajes
 

@@ -17,23 +17,23 @@ Este generador de nombres funciona con cualquier nombre, corto o largo, con o si
 
 Escribe tu nombre en el cuadro de arriba. Verás todas las versiones al mismo tiempo.
 
-Elige la que más vaya contigo y cópiala. Si quieres un toque extra, agrégale un símbolo antes y después, como ✿ o ♡.
+Elige la que más vaya contigo y cópiala. Si quieres un toque extra, agrégale [un símbolo](/letras-con-simbolos) antes y después, como ✿ o ♡.
 
 ## Estilos para tu nombre
 
-El mismo nombre puede verse tierno, elegante o rudo según el estilo. Estos son los tres más elegidos.
+El mismo nombre puede verse [tierno](/letras-lindas), [elegante](/letras-elegantes) o [rudo](/letras-chidas) según el estilo. Estos son los tres más elegidos.
 
 ### Tu nombre en cursiva
 
-La cursiva es la favorita para nombres porque se ve como una firma. Por ejemplo, Luis en cursiva queda así: 𝓛𝓾𝓲𝓼. Y Valentina: 𝓥𝓪𝓵𝓮𝓷𝓽𝓲𝓷𝓪.
+La [cursiva](/letras-cursivas) es la favorita para nombres porque se ve como una firma. Por ejemplo, Luis en cursiva queda así: 𝓛𝓾𝓲𝓼. Y Valentina: 𝓥𝓪𝓵𝓮𝓷𝓽𝓲𝓷𝓪.
 
 ### Nombres con letras aesthetic
 
-Si tu perfil es tranquilo y bonito, prueba tu nombre en un estilo aesthetic con un símbolo suave: ☾ Ａｎａ o ✧ ʀᴇɢɪɴᴀ ✧.
+Si tu perfil es tranquilo y bonito, prueba tu nombre en un [estilo aesthetic](/letras-aesthetic) con un símbolo suave: ☾ Ａｎａ o ✧ ʀᴇɢɪɴᴀ ✧.
 
 ### Nombres con letras chidas
 
-Para un nick o un perfil con actitud, las letras gruesas y góticas son las mejores. Así se ve el nombre David con estilo: 𝕯𝖆𝖛𝖎𝖉 o ꧁𝐃𝐀𝐕𝐈𝐃꧂.
+Para un nick o un perfil con actitud, las letras gruesas y [góticas](/letras-goticas) son las mejores. Así se ve el nombre David con estilo: 𝕯𝖆𝖛𝖎𝖉 o ꧁𝐃𝐀𝐕𝐈𝐃꧂.
 
 ## Ejemplos de nombres populares
 
