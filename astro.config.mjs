@@ -6,4 +6,6 @@ export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'file', inlineStylesheets: 'always' },
   integrations: [sitemap()],
+  // Older phones (common in Mexico) must still get the mobile layout
+  vite: { build: { cssTarget: ['chrome80', 'safari13', 'firefox78', 'edge88'] } },
 });

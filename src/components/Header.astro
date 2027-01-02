@@ -8,7 +8,7 @@ const groups = [
   ['juegos', 'Juegos'],
   ['mas', 'Más'],
 ];
-const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/$/, '') || '/';
 ---
 <header class="site-head">
   <div class="hwrap">

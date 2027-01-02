@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 const { current, group } = Astro.props;
-const all = (await getCollection('paginas')).filter((p) => p.id !== current && p.id !== 'inicio');
+const all = (await getCollection('paginas')).sort((a, b) => a.data.order - b.data.order).filter((p) => p.id !== current && p.id !== 'inicio');
 const same = all.filter((p) => p.data.group === group);
 const rest = all.filter((p) => p.data.group !== group);
 const picks = [...same, ...rest].slice(0, 8);
